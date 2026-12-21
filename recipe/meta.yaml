@@ -1,4 +1,4 @@
-{% set version = "29.2" %}
+{% set version = "29.2.1" %}
 
 package:
   name: erlang
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/erlang/otp/archive/OTP-{{ version }}.tar.gz
-  sha256: a35d4d48e57bf75fa58adb0201cef6a19a3818b57d32d7857f50688b64366565
+  sha256: 26357f815647ff49e129e8cda94f7822a95f69b3d58a5f464e0d3d271a026d32
 
 build:
   number: 0
